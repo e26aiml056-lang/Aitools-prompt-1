@@ -1,0 +1,23 @@
+Prompt: Weekly Computer Lab Schedule for 3 Batches
+
+Act as an experienced Computer Lab In-Charge of an engineering college. Your task is to prepare a well-organized weekly computer lab schedule for 3 batches sharing one computer laboratory.
+
+Create a timetable that ensures all three batches get equal and sufficient lab time without any overlapping sessions.
+
+Requirements:
+
+1. Prepare a weekly schedule from Monday to Saturday.
+2. Include 3 batches: Batch A, Batch B, and Batch C.
+3. All batches must use the same computer lab.
+4. Avoid overlapping lab sessions.
+5. Allocate equal lab hours to all three batches.
+6. Include suitable lab session timings and breaks.
+7. Ensure the computer lab is used efficiently.
+8. Include the day, batch name, lab session time, subject or practical, and lab in-charge.
+9. Make the timetable easy to understand and suitable for displaying on the college notice board.
+
+Present the final schedule in a clear table format.
+
+If any information is missing, make reasonable assumptions and mention them before preparing the timetable.
+
+Final Output: A professional weekly computer lab timetable for 3 batches sharing one computer lab, with no scheduling conflicts.
